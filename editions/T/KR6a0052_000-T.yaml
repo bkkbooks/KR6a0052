@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0052/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大生義經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0052.xml
+    old_id: T01n0052
+hash: sha256:a7faa0f869d1cffd20fbd13a1147b7327834c95e30f7a577c82f9ed6f37573cf
